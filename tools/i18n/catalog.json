@@ -1,0 +1,408 @@
+{
+    "Fexa AI Connector (PrestaShop 1.7)": {},
+    "Connect your store with Fexa AI services. Built for PrestaShop 1.7 / PHP 7.4+.": {
+        "fr": "Connectez votre boutique aux services de Fexa AI. Édition pour PrestaShop 1.7 / PHP 7.4+.",
+        "de": "Verbinden Sie Ihren Shop mit den Diensten von Fexa AI. Edition für PrestaShop 1.7 / PHP 7.4+.",
+        "es": "Conecte su tienda con los servicios de Fexa AI. Edición para PrestaShop 1.7 / PHP 7.4+.",
+        "it": "Collega il tuo negozio ai servizi di Fexa AI. Edizione per PrestaShop 1.7 / PHP 7.4+.",
+        "nl": "Koppel uw winkel aan de diensten van Fexa AI. Editie voor PrestaShop 1.7 / PHP 7.4+.",
+        "pt": "Ligue a sua loja aos serviços da Fexa AI. Edição para PrestaShop 1.7 / PHP 7.4+.",
+        "pl": "Połącz swój sklep z usługami Fexa AI. Edycja dla PrestaShop 1.7 / PHP 7.4+."
+    },
+    "Do you really want to uninstall Fexa AI Connector?": {
+        "fr": "Voulez-vous vraiment désinstaller Fexa AI Connector ?",
+        "de": "Möchten Sie Fexa AI Connector wirklich deinstallieren?",
+        "es": "¿Seguro que desea desinstalar Fexa AI Connector?",
+        "it": "Vuoi davvero disinstallare Fexa AI Connector?",
+        "nl": "Weet u zeker dat u Fexa AI Connector wilt verwijderen?",
+        "pt": "Tem a certeza de que pretende desinstalar o Fexa AI Connector?",
+        "pl": "Czy na pewno chcesz odinstalować Fexa AI Connector?"
+    },
+    "PrestaShop 1.7 / PHP 7.4 edition": {
+        "fr": "Édition PrestaShop 1.7 / PHP 7.4",
+        "de": "Edition für PrestaShop 1.7 / PHP 7.4",
+        "es": "Edición PrestaShop 1.7 / PHP 7.4",
+        "it": "Edizione PrestaShop 1.7 / PHP 7.4",
+        "nl": "Editie PrestaShop 1.7 / PHP 7.4",
+        "pt": "Edição PrestaShop 1.7 / PHP 7.4",
+        "pl": "Edycja PrestaShop 1.7 / PHP 7.4"
+    },
+    "Automatically optimize your store for SEO and AI answer engines (ChatGPT, Perplexity, Google AI Overviews): descriptions, meta tags, ALT attributes, translations and an /llms.txt file, generated in one click.": {
+        "fr": "Optimisez automatiquement votre boutique pour le SEO et les moteurs de réponse IA (ChatGPT, Perplexity, Google SGE) : descriptions, méta, balises ALT, traductions et fichier /llms.txt, générés en un clic.",
+        "de": "Optimieren Sie Ihren Shop automatisch für SEO und KI-Antwortmaschinen (ChatGPT, Perplexity, Google AI Overviews): Beschreibungen, Meta-Tags, ALT-Attribute, Übersetzungen und eine /llms.txt-Datei, mit einem Klick erstellt.",
+        "es": "Optimice automáticamente su tienda para el SEO y los motores de respuesta IA (ChatGPT, Perplexity, Google AI Overviews): descripciones, metaetiquetas, atributos ALT, traducciones y un archivo /llms.txt, generados en un clic.",
+        "it": "Ottimizza automaticamente il tuo negozio per la SEO e i motori di risposta IA (ChatGPT, Perplexity, Google AI Overviews): descrizioni, meta tag, attributi ALT, traduzioni e un file /llms.txt, generati in un clic.",
+        "nl": "Optimaliseer uw winkel automatisch voor SEO en AI-antwoordmachines (ChatGPT, Perplexity, Google AI Overviews): beschrijvingen, metatags, ALT-attributen, vertalingen en een /llms.txt-bestand, met één klik gegenereerd.",
+        "pt": "Otimize automaticamente a sua loja para SEO e motores de resposta IA (ChatGPT, Perplexity, Google AI Overviews): descrições, metatags, atributos ALT, traduções e um ficheiro /llms.txt, gerados num clique.",
+        "pl": "Automatycznie optymalizuj sklep pod SEO i wyszukiwarki odpowiedzi AI (ChatGPT, Perplexity, Google AI Overviews): opisy, metatagi, atrybuty ALT, tłumaczenia i plik /llms.txt, generowane jednym kliknięciem."
+    },
+    "Go to Fexa AI": {
+        "fr": "Accéder à Fexa AI",
+        "de": "Zu Fexa AI",
+        "es": "Ir a Fexa AI",
+        "it": "Vai a Fexa AI",
+        "nl": "Naar Fexa AI",
+        "pt": "Aceder à Fexa AI",
+        "pl": "Przejdź do Fexa AI"
+    },
+    "Open my dashboard": {
+        "fr": "Ouvrir mon tableau de bord",
+        "de": "Mein Dashboard öffnen",
+        "es": "Abrir mi panel",
+        "it": "Apri la mia dashboard",
+        "nl": "Mijn dashboard openen",
+        "pt": "Abrir o meu painel",
+        "pl": "Otwórz mój panel"
+    },
+    "What Fexa AI optimizes for you": {
+        "fr": "Ce que Fexa AI optimise pour vous",
+        "de": "Was Fexa AI für Sie optimiert",
+        "es": "Lo que Fexa AI optimiza por usted",
+        "it": "Cosa ottimizza Fexa AI per te",
+        "nl": "Wat Fexa AI voor u optimaliseert",
+        "pt": "O que a Fexa AI otimiza por si",
+        "pl": "Co Fexa AI optymalizuje za Ciebie"
+    },
+    "SEO rewritten by AI": {
+        "fr": "SEO réécrit par l'IA",
+        "de": "Von KI neu geschriebenes SEO",
+        "es": "SEO reescrito por la IA",
+        "it": "SEO riscritta dall'IA",
+        "nl": "SEO herschreven door AI",
+        "pt": "SEO reescrito pela IA",
+        "pl": "SEO przepisane przez AI"
+    },
+    "Titles, meta descriptions, descriptions and ALT attributes optimized automatically.": {
+        "fr": "Titres, méta-descriptions, descriptions et balises ALT optimisés automatiquement.",
+        "de": "Titel, Meta-Beschreibungen, Beschreibungen und ALT-Attribute automatisch optimiert.",
+        "es": "Títulos, metadescripciones, descripciones y atributos ALT optimizados automáticamente.",
+        "it": "Titoli, meta description, descrizioni e attributi ALT ottimizzati automaticamente.",
+        "nl": "Titels, metabeschrijvingen, beschrijvingen en ALT-attributen automatisch geoptimaliseerd.",
+        "pt": "Títulos, meta descrições, descrições e atributos ALT otimizados automaticamente.",
+        "pl": "Tytuły, metaopisy, opisy i atrybuty ALT optymalizowane automatycznie."
+    },
+    "Multilingual translations": {
+        "fr": "Traductions multilingues",
+        "de": "Mehrsprachige Übersetzungen",
+        "es": "Traducciones multilingües",
+        "it": "Traduzioni multilingue",
+        "nl": "Meertalige vertalingen",
+        "pt": "Traduções multilingues",
+        "pl": "Tłumaczenia wielojęzyczne"
+    },
+    "Your whole catalog translated and optimized for each language, in one click.": {
+        "fr": "Tout votre catalogue traduit et optimisé pour chaque langue, en un clic.",
+        "de": "Ihr gesamter Katalog, mit einem Klick für jede Sprache übersetzt und optimiert.",
+        "es": "Todo su catálogo traducido y optimizado para cada idioma, en un clic.",
+        "it": "Tutto il tuo catalogo tradotto e ottimizzato per ogni lingua, in un clic.",
+        "nl": "Uw volledige catalogus vertaald en geoptimaliseerd voor elke taal, met één klik.",
+        "pt": "Todo o seu catálogo traduzido e otimizado para cada idioma, num clique.",
+        "pl": "Cały katalog przetłumaczony i zoptymalizowany dla każdego języka jednym kliknięciem."
+    },
+    "/llms.txt file (new)": {
+        "fr": "Fichier /llms.txt (nouveau)",
+        "de": "/llms.txt-Datei (neu)",
+        "es": "Archivo /llms.txt (nuevo)",
+        "it": "File /llms.txt (novità)",
+        "nl": "/llms.txt-bestand (nieuw)",
+        "pt": "Ficheiro /llms.txt (novo)",
+        "pl": "Plik /llms.txt (nowość)"
+    },
+    "An AI-readable map of your store, served automatically at the root (/llms.txt).": {
+        "fr": "Une carte de votre boutique lisible par les IA, servie automatiquement à la racine (/llms.txt).",
+        "de": "Eine für KI lesbare Übersicht Ihres Shops, automatisch im Stammverzeichnis bereitgestellt (/llms.txt).",
+        "es": "Un mapa de su tienda legible por las IA, servido automáticamente en la raíz (/llms.txt).",
+        "it": "Una mappa del tuo negozio leggibile dalle IA, servita automaticamente nella radice (/llms.txt).",
+        "nl": "Een voor AI leesbare kaart van uw winkel, automatisch aangeboden in de hoofdmap (/llms.txt).",
+        "pt": "Um mapa da sua loja legível por IA, servido automaticamente na raiz (/llms.txt).",
+        "pl": "Mapa Twojego sklepu czytelna dla AI, automatycznie udostępniana w katalogu głównym (/llms.txt)."
+    },
+    "AI answer engines": {
+        "fr": "Moteurs de réponse IA",
+        "de": "KI-Antwortmaschinen",
+        "es": "Motores de respuesta IA",
+        "it": "Motori di risposta IA",
+        "nl": "AI-antwoordmachines",
+        "pt": "Motores de resposta IA",
+        "pl": "Wyszukiwarki odpowiedzi AI"
+    },
+    "Content ready for ChatGPT, Perplexity and Google AI Overviews, so AI can cite your store.": {
+        "fr": "Contenu prêt pour ChatGPT, Perplexity et Google SGE — votre boutique citée par les IA.",
+        "de": "Inhalte bereit für ChatGPT, Perplexity und Google AI Overviews, damit KI Ihren Shop zitieren kann.",
+        "es": "Contenido listo para ChatGPT, Perplexity y Google AI Overviews, para que las IA puedan citar su tienda.",
+        "it": "Contenuti pronti per ChatGPT, Perplexity e Google AI Overviews, perché le IA possano citare il tuo negozio.",
+        "nl": "Inhoud klaar voor ChatGPT, Perplexity en Google AI Overviews, zodat AI uw winkel kan citeren.",
+        "pt": "Conteúdo pronto para o ChatGPT, Perplexity e Google AI Overviews, para que a IA possa citar a sua loja.",
+        "pl": "Treści gotowe dla ChatGPT, Perplexity i Google AI Overviews, aby AI mogła cytować Twój sklep."
+    },
+    "Connect your store in 1 click": {
+        "fr": "Connectez votre boutique en 1 clic",
+        "de": "Verbinden Sie Ihren Shop mit 1 Klick",
+        "es": "Conecte su tienda en 1 clic",
+        "it": "Collega il tuo negozio in 1 clic",
+        "nl": "Koppel uw winkel met 1 klik",
+        "pt": "Ligue a sua loja em 1 clique",
+        "pl": "Połącz sklep jednym kliknięciem"
+    },
+    "Connect your store in 1 click: click the button, then confirm on Fexa AI. No key to copy.": {
+        "fr": "Connectez votre boutique en 1 clic : cliquez sur le bouton, puis confirmez sur Fexa AI. Aucune clé à copier.",
+        "de": "Verbinden Sie Ihren Shop mit 1 Klick: Klicken Sie auf die Schaltfläche und bestätigen Sie dann bei Fexa AI. Kein Schlüssel zu kopieren.",
+        "es": "Conecte su tienda en 1 clic: haga clic en el botón y confirme en Fexa AI. No hay ninguna clave que copiar.",
+        "it": "Collega il tuo negozio in 1 clic: fai clic sul pulsante, poi conferma su Fexa AI. Nessuna chiave da copiare.",
+        "nl": "Koppel uw winkel met 1 klik: klik op de knop en bevestig daarna op Fexa AI. U hoeft geen sleutel te kopiëren.",
+        "pt": "Ligue a sua loja em 1 clique: clique no botão e confirme na Fexa AI. Nenhuma chave para copiar.",
+        "pl": "Połącz sklep jednym kliknięciem: kliknij przycisk, a następnie potwierdź w Fexa AI. Nie musisz kopiować żadnego klucza."
+    },
+    "Connect to a Fexa AI account": {
+        "fr": "Connecter à un compte Fexa AI",
+        "de": "Mit einem Fexa AI-Konto verbinden",
+        "es": "Conectar a una cuenta de Fexa AI",
+        "it": "Collega a un account Fexa AI",
+        "nl": "Koppelen aan een Fexa AI-account",
+        "pt": "Ligar a uma conta Fexa AI",
+        "pl": "Połącz z kontem Fexa AI"
+    },
+    "Connect to Fexa AI": {
+        "fr": "Connecter à Fexa AI",
+        "de": "Mit Fexa AI verbinden",
+        "es": "Conectar con Fexa AI",
+        "it": "Collega a Fexa AI",
+        "nl": "Koppelen aan Fexa AI",
+        "pt": "Ligar à Fexa AI",
+        "pl": "Połącz z Fexa AI"
+    },
+    "Click “Open Fexa AI to finish”: the security code is passed automatically, there is nothing to retype. Link valid for 15 minutes.": {
+        "fr": "Cliquez sur « Ouvrir Fexa AI pour finaliser » : le code de sécurité est transmis automatiquement, vous n'avez rien à recopier. Lien valable 15 minutes.",
+        "de": "Klicken Sie auf „Fexa AI öffnen und abschließen“: Der Sicherheitscode wird automatisch übertragen, Sie müssen nichts abtippen. Link 15 Minuten gültig.",
+        "es": "Haga clic en «Abrir Fexa AI para finalizar»: el código de seguridad se transmite automáticamente, no tiene que copiar nada. Enlace válido durante 15 minutos.",
+        "it": "Fai clic su «Apri Fexa AI per completare»: il codice di sicurezza viene trasmesso automaticamente, non devi ricopiare nulla. Link valido per 15 minuti.",
+        "nl": "Klik op “Fexa AI openen om af te ronden”: de beveiligingscode wordt automatisch doorgegeven, u hoeft niets over te typen. Link 15 minuten geldig.",
+        "pt": "Clique em «Abrir a Fexa AI para concluir»: o código de segurança é transmitido automaticamente, não tem nada para copiar. Ligação válida durante 15 minutos.",
+        "pl": "Kliknij „Otwórz Fexa AI, aby dokończyć”: kod bezpieczeństwa zostanie przekazany automatycznie, nie musisz niczego przepisywać. Link ważny przez 15 minut."
+    },
+    "Open Fexa AI to finish": {
+        "fr": "Ouvrir Fexa AI pour finaliser",
+        "de": "Fexa AI öffnen und abschließen",
+        "es": "Abrir Fexa AI para finalizar",
+        "it": "Apri Fexa AI per completare",
+        "nl": "Fexa AI openen om af te ronden",
+        "pt": "Abrir a Fexa AI para concluir",
+        "pl": "Otwórz Fexa AI, aby dokończyć"
+    },
+    "Security code (for verification):": {
+        "fr": "Code de sécurité (pour vérification) :",
+        "de": "Sicherheitscode (zur Überprüfung):",
+        "es": "Código de seguridad (para verificación):",
+        "it": "Codice di sicurezza (per verifica):",
+        "nl": "Beveiligingscode (ter controle):",
+        "pt": "Código de segurança (para verificação):",
+        "pl": "Kod bezpieczeństwa (do weryfikacji):"
+    },
+    "Do not paste this code anywhere: it is already in the link.": {
+        "fr": "Ne collez ce code nulle part : il est déjà dans le lien.",
+        "de": "Fügen Sie diesen Code nirgendwo ein: Er ist bereits im Link enthalten.",
+        "es": "No pegue este código en ningún sitio: ya está incluido en el enlace.",
+        "it": "Non incollare questo codice da nessuna parte: è già nel link.",
+        "nl": "Plak deze code nergens: hij zit al in de link.",
+        "pt": "Não cole este código em lado nenhum: já está incluído na ligação.",
+        "pl": "Nie wklejaj tego kodu nigdzie: jest już w linku."
+    },
+    "Try again": {
+        "fr": "Réessayer",
+        "de": "Erneut versuchen",
+        "es": "Reintentar",
+        "it": "Riprova",
+        "nl": "Opnieuw proberen",
+        "pt": "Tentar novamente",
+        "pl": "Spróbuj ponownie"
+    },
+    "Manual connection (advanced) — 64-character API key": {
+        "fr": "Connexion manuelle (avancé) — clé API à 64 caractères",
+        "de": "Manuelle Verbindung (erweitert) — API-Schlüssel mit 64 Zeichen",
+        "es": "Conexión manual (avanzado) — clave API de 64 caracteres",
+        "it": "Connessione manuale (avanzata) — chiave API di 64 caratteri",
+        "nl": "Handmatige koppeling (geavanceerd) — API-sleutel van 64 tekens",
+        "pt": "Ligação manual (avançado) — chave API de 64 caracteres",
+        "pl": "Połączenie ręczne (zaawansowane) — klucz API z 64 znaków"
+    },
+    "Use this only if the 1-click connection does not work. The key below is 64 characters long — it is NOT the 6-character code.": {
+        "fr": "À utiliser seulement si la connexion en 1 clic ne fonctionne pas. La clé ci-dessous fait 64 caractères — ce n'est PAS le code à 6 caractères.",
+        "de": "Nur verwenden, wenn die 1-Klick-Verbindung nicht funktioniert. Der Schlüssel unten hat 64 Zeichen — es ist NICHT der 6-stellige Code.",
+        "es": "Úselo solo si la conexión en 1 clic no funciona. La clave de abajo tiene 64 caracteres — NO es el código de 6 caracteres.",
+        "it": "Da usare solo se la connessione in 1 clic non funziona. La chiave qui sotto è di 64 caratteri — NON è il codice di 6 caratteri.",
+        "nl": "Gebruik dit alleen als de koppeling met 1 klik niet werkt. De sleutel hieronder is 64 tekens lang — het is NIET de code van 6 tekens.",
+        "pt": "Utilize apenas se a ligação em 1 clique não funcionar. A chave abaixo tem 64 caracteres — NÃO é o código de 6 caracteres.",
+        "pl": "Używaj tylko wtedy, gdy połączenie jednym kliknięciem nie działa. Poniższy klucz ma 64 znaki — to NIE jest 6-znakowy kod."
+    },
+    "Copy this key (64 characters) and paste it into the “API key” field of your Fexa AI dashboard.": {
+        "fr": "Copiez cette clé (64 caractères) et collez-la dans le champ « Clé API » de votre tableau de bord Fexa AI.",
+        "de": "Kopieren Sie diesen Schlüssel (64 Zeichen) und fügen Sie ihn in das Feld „API-Schlüssel“ Ihres Fexa AI-Dashboards ein.",
+        "es": "Copie esta clave (64 caracteres) y péguela en el campo «Clave API» de su panel de Fexa AI.",
+        "it": "Copia questa chiave (64 caratteri) e incollala nel campo «Chiave API» della tua dashboard Fexa AI.",
+        "nl": "Kopieer deze sleutel (64 tekens) en plak hem in het veld “API-sleutel” van uw Fexa AI-dashboard.",
+        "pt": "Copie esta chave (64 caracteres) e cole-a no campo «Chave API» do seu painel Fexa AI.",
+        "pl": "Skopiuj ten klucz (64 znaki) i wklej go w pole „Klucz API” w panelu Fexa AI."
+    },
+    "Copy key": {
+        "fr": "Copier la clé",
+        "de": "Schlüssel kopieren",
+        "es": "Copiar la clave",
+        "it": "Copia la chiave",
+        "nl": "Sleutel kopiëren",
+        "pt": "Copiar a chave",
+        "pl": "Kopiuj klucz"
+    },
+    "The PHP cURL extension is not enabled on your server: the module cannot reach Fexa AI. Ask your host to enable the PHP “curl” extension, or use the manual connection below.": {
+        "fr": "L'extension PHP cURL n'est pas activée sur votre serveur : le module ne peut pas contacter Fexa AI. Demandez à votre hébergeur d'activer l'extension « curl » de PHP, ou utilisez la connexion manuelle ci-dessous.",
+        "de": "Die PHP-Erweiterung cURL ist auf Ihrem Server nicht aktiviert: Das Modul kann Fexa AI nicht erreichen. Bitten Sie Ihren Hoster, die PHP-Erweiterung „curl“ zu aktivieren, oder nutzen Sie die manuelle Verbindung unten.",
+        "es": "La extensión PHP cURL no está activada en su servidor: el módulo no puede contactar con Fexa AI. Pida a su proveedor de alojamiento que active la extensión «curl» de PHP o utilice la conexión manual de abajo.",
+        "it": "L'estensione PHP cURL non è attiva sul tuo server: il modulo non può contattare Fexa AI. Chiedi al tuo hosting di attivare l'estensione «curl» di PHP, oppure usa la connessione manuale qui sotto.",
+        "nl": "De PHP-extensie cURL is niet ingeschakeld op uw server: de module kan Fexa AI niet bereiken. Vraag uw hostingprovider de PHP-extensie “curl” in te schakelen, of gebruik de handmatige koppeling hieronder.",
+        "pt": "A extensão PHP cURL não está ativada no seu servidor: o módulo não consegue contactar a Fexa AI. Peça ao seu alojamento para ativar a extensão «curl» do PHP, ou utilize a ligação manual abaixo.",
+        "pl": "Rozszerzenie PHP cURL nie jest włączone na Twoim serwerze: moduł nie może połączyć się z Fexa AI. Poproś dostawcę hostingu o włączenie rozszerzenia PHP „curl” lub użyj połączenia ręcznego poniżej."
+    },
+    "The module could not determine your store address or prepare its API key. Check your store URL (Shop Parameters › Traffic and SEO), then try again.": {
+        "fr": "Le module n'a pas pu déterminer l'adresse de votre boutique ou préparer sa clé API. Vérifiez l'URL de votre boutique (Paramètres de la boutique › Trafic et SEO), puis réessayez.",
+        "de": "Das Modul konnte die Adresse Ihres Shops nicht ermitteln oder seinen API-Schlüssel nicht vorbereiten. Prüfen Sie die URL Ihres Shops (Shop-Parameter › Traffic und SEO) und versuchen Sie es erneut.",
+        "es": "El módulo no ha podido determinar la dirección de su tienda ni preparar su clave API. Compruebe la URL de su tienda (Parámetros de la tienda › Tráfico y SEO) y vuelva a intentarlo.",
+        "it": "Il modulo non è riuscito a determinare l'indirizzo del tuo negozio o a preparare la sua chiave API. Verifica l'URL del negozio (Parametri negozio › Traffico e SEO), poi riprova.",
+        "nl": "De module kon het adres van uw winkel niet bepalen of de API-sleutel niet voorbereiden. Controleer de URL van uw winkel (Winkelinstellingen › Verkeer en SEO) en probeer het opnieuw.",
+        "pt": "O módulo não conseguiu determinar o endereço da sua loja nem preparar a chave API. Verifique o URL da sua loja (Parâmetros da loja › Tráfego e SEO) e tente novamente.",
+        "pl": "Moduł nie mógł ustalić adresu Twojego sklepu ani przygotować klucza API. Sprawdź adres URL sklepu (Preferencje sklepu › Ruch i SEO), a następnie spróbuj ponownie."
+    },
+    "Your server cannot find the Fexa AI address (DNS resolution of fexaai.com failed). Ask your host to check the server DNS configuration, then try again. In the meantime, the manual connection below works.": {
+        "fr": "Votre serveur n'arrive pas à trouver l'adresse de Fexa AI (échec de la résolution DNS de fexaai.com). Demandez à votre hébergeur de vérifier la configuration DNS du serveur, puis réessayez. En attendant, la connexion manuelle ci-dessous fonctionne.",
+        "de": "Ihr Server findet die Adresse von Fexa AI nicht (DNS-Auflösung von fexaai.com fehlgeschlagen). Bitten Sie Ihren Hoster, die DNS-Konfiguration des Servers zu prüfen, und versuchen Sie es dann erneut. Bis dahin funktioniert die manuelle Verbindung unten.",
+        "es": "Su servidor no encuentra la dirección de Fexa AI (falló la resolución DNS de fexaai.com). Pida a su proveedor de alojamiento que revise la configuración DNS del servidor y vuelva a intentarlo. Mientras tanto, la conexión manual de abajo funciona.",
+        "it": "Il tuo server non riesce a trovare l'indirizzo di Fexa AI (risoluzione DNS di fexaai.com non riuscita). Chiedi al tuo hosting di verificare la configurazione DNS del server, poi riprova. Nel frattempo, la connessione manuale qui sotto funziona.",
+        "nl": "Uw server kan het adres van Fexa AI niet vinden (DNS-resolutie van fexaai.com mislukt). Vraag uw hostingprovider de DNS-configuratie van de server te controleren en probeer het opnieuw. Intussen werkt de handmatige koppeling hieronder.",
+        "pt": "O seu servidor não consegue encontrar o endereço da Fexa AI (falha na resolução DNS de fexaai.com). Peça ao seu alojamento para verificar a configuração DNS do servidor e tente novamente. Entretanto, a ligação manual abaixo funciona.",
+        "pl": "Twój serwer nie może znaleźć adresu Fexa AI (nieudane rozwiązanie nazwy DNS fexaai.com). Poproś dostawcę hostingu o sprawdzenie konfiguracji DNS serwera, a następnie spróbuj ponownie. W międzyczasie działa połączenie ręczne poniżej."
+    },
+    "Your server could not connect to Fexa AI (connection to fexaai.com refused or blocked). A firewall is probably blocking outgoing connections: ask your host to allow outgoing HTTPS connections (port 443) to fexaai.com, then try again. In the meantime, the manual connection below works.": {
+        "fr": "Votre serveur n'a pas pu se connecter à Fexa AI (connexion refusée ou bloquée vers fexaai.com). Un pare-feu bloque probablement les connexions sortantes : demandez à votre hébergeur d'autoriser les connexions HTTPS sortantes (port 443) vers fexaai.com, puis réessayez. En attendant, la connexion manuelle ci-dessous fonctionne.",
+        "de": "Ihr Server konnte keine Verbindung zu Fexa AI herstellen (Verbindung zu fexaai.com abgelehnt oder blockiert). Wahrscheinlich blockiert eine Firewall ausgehende Verbindungen: Bitten Sie Ihren Hoster, ausgehende HTTPS-Verbindungen (Port 443) zu fexaai.com zu erlauben, und versuchen Sie es dann erneut. Bis dahin funktioniert die manuelle Verbindung unten.",
+        "es": "Su servidor no ha podido conectarse a Fexa AI (conexión a fexaai.com rechazada o bloqueada). Probablemente un cortafuegos bloquea las conexiones salientes: pida a su proveedor de alojamiento que permita las conexiones HTTPS salientes (puerto 443) hacia fexaai.com y vuelva a intentarlo. Mientras tanto, la conexión manual de abajo funciona.",
+        "it": "Il tuo server non è riuscito a connettersi a Fexa AI (connessione a fexaai.com rifiutata o bloccata). Probabilmente un firewall blocca le connessioni in uscita: chiedi al tuo hosting di consentire le connessioni HTTPS in uscita (porta 443) verso fexaai.com, poi riprova. Nel frattempo, la connessione manuale qui sotto funziona.",
+        "nl": "Uw server kon geen verbinding maken met Fexa AI (verbinding met fexaai.com geweigerd of geblokkeerd). Waarschijnlijk blokkeert een firewall uitgaande verbindingen: vraag uw hostingprovider uitgaande HTTPS-verbindingen (poort 443) naar fexaai.com toe te staan en probeer het opnieuw. Intussen werkt de handmatige koppeling hieronder.",
+        "pt": "O seu servidor não conseguiu ligar-se à Fexa AI (ligação a fexaai.com recusada ou bloqueada). Provavelmente uma firewall bloqueia as ligações de saída: peça ao seu alojamento para permitir ligações HTTPS de saída (porta 443) para fexaai.com e tente novamente. Entretanto, a ligação manual abaixo funciona.",
+        "pl": "Twój serwer nie mógł połączyć się z Fexa AI (połączenie z fexaai.com odrzucone lub zablokowane). Prawdopodobnie zapora sieciowa blokuje połączenia wychodzące: poproś dostawcę hostingu o zezwolenie na wychodzące połączenia HTTPS (port 443) do fexaai.com, a następnie spróbuj ponownie. W międzyczasie działa połączenie ręczne poniżej."
+    },
+    "Fexa AI did not respond in time (15-second timeout exceeded). Try again in a moment. If it happens again, a firewall or proxy may be filtering the outgoing connections from your server to fexaai.com: report it to your host, or use the manual connection below.": {
+        "fr": "Fexa AI n'a pas répondu à temps (délai de 15 secondes dépassé). Réessayez dans quelques instants. Si cela se reproduit, un pare-feu ou un proxy filtre peut-être les connexions sortantes de votre serveur vers fexaai.com : signalez-le à votre hébergeur, ou utilisez la connexion manuelle ci-dessous.",
+        "de": "Fexa AI hat nicht rechtzeitig geantwortet (Zeitlimit von 15 Sekunden überschritten). Versuchen Sie es gleich noch einmal. Falls es erneut passiert, filtert möglicherweise eine Firewall oder ein Proxy die ausgehenden Verbindungen Ihres Servers zu fexaai.com: Melden Sie dies Ihrem Hoster oder nutzen Sie die manuelle Verbindung unten.",
+        "es": "Fexa AI no ha respondido a tiempo (se superó el límite de 15 segundos). Vuelva a intentarlo en unos instantes. Si se repite, puede que un cortafuegos o un proxy filtre las conexiones salientes de su servidor hacia fexaai.com: comuníqueselo a su proveedor de alojamiento o utilice la conexión manual de abajo.",
+        "it": "Fexa AI non ha risposto in tempo (superato il limite di 15 secondi). Riprova tra qualche istante. Se succede di nuovo, un firewall o un proxy potrebbe filtrare le connessioni in uscita del tuo server verso fexaai.com: segnalalo al tuo hosting, oppure usa la connessione manuale qui sotto.",
+        "nl": "Fexa AI reageerde niet op tijd (limiet van 15 seconden overschreden). Probeer het zo meteen opnieuw. Gebeurt het weer, dan filtert een firewall of proxy mogelijk de uitgaande verbindingen van uw server naar fexaai.com: meld dit aan uw hostingprovider, of gebruik de handmatige koppeling hieronder.",
+        "pt": "A Fexa AI não respondeu a tempo (limite de 15 segundos excedido). Tente novamente dentro de instantes. Se voltar a acontecer, uma firewall ou um proxy pode estar a filtrar as ligações de saída do seu servidor para fexaai.com: informe o seu alojamento, ou utilize a ligação manual abaixo.",
+        "pl": "Fexa AI nie odpowiedziała na czas (przekroczono limit 15 sekund). Spróbuj ponownie za chwilę. Jeśli sytuacja się powtórzy, zapora sieciowa lub proxy może filtrować połączenia wychodzące z Twojego serwera do fexaai.com: zgłoś to dostawcy hostingu lub użyj połączenia ręcznego poniżej."
+    },
+    "The secure (SSL) connection to fexaai.com failed: your server could not verify the certificate (missing or outdated root certificates, or a wrong server clock). Ask your host to update the server root certificates (ca-certificates package or the PHP curl.cainfo setting), then try again. In the meantime, the manual connection below works.": {
+        "fr": "La connexion sécurisée (SSL) vers fexaai.com a échoué : votre serveur n'a pas pu vérifier le certificat (certificats racines absents ou périmés, ou horloge du serveur déréglée). Demandez à votre hébergeur de mettre à jour les certificats racines du serveur (paquet ca-certificates ou réglage curl.cainfo de PHP), puis réessayez. En attendant, la connexion manuelle ci-dessous fonctionne.",
+        "de": "Die sichere Verbindung (SSL) zu fexaai.com ist fehlgeschlagen: Ihr Server konnte das Zertifikat nicht prüfen (fehlende oder veraltete Stammzertifikate oder falsch gestellte Serveruhr). Bitten Sie Ihren Hoster, die Stammzertifikate des Servers zu aktualisieren (Paket ca-certificates oder PHP-Einstellung curl.cainfo), und versuchen Sie es dann erneut. Bis dahin funktioniert die manuelle Verbindung unten.",
+        "es": "La conexión segura (SSL) con fexaai.com ha fallado: su servidor no ha podido verificar el certificado (certificados raíz ausentes o caducados, o reloj del servidor desajustado). Pida a su proveedor de alojamiento que actualice los certificados raíz del servidor (paquete ca-certificates o ajuste curl.cainfo de PHP) y vuelva a intentarlo. Mientras tanto, la conexión manual de abajo funciona.",
+        "it": "La connessione sicura (SSL) verso fexaai.com non è riuscita: il tuo server non ha potuto verificare il certificato (certificati radice mancanti o scaduti, oppure orologio del server non corretto). Chiedi al tuo hosting di aggiornare i certificati radice del server (pacchetto ca-certificates o impostazione curl.cainfo di PHP), poi riprova. Nel frattempo, la connessione manuale qui sotto funziona.",
+        "nl": "De beveiligde verbinding (SSL) met fexaai.com is mislukt: uw server kon het certificaat niet verifiëren (ontbrekende of verouderde rootcertificaten, of een verkeerd ingestelde serverklok). Vraag uw hostingprovider de rootcertificaten van de server bij te werken (pakket ca-certificates of PHP-instelling curl.cainfo) en probeer het opnieuw. Intussen werkt de handmatige koppeling hieronder.",
+        "pt": "A ligação segura (SSL) a fexaai.com falhou: o seu servidor não conseguiu verificar o certificado (certificados raiz em falta ou desatualizados, ou relógio do servidor desacertado). Peça ao seu alojamento para atualizar os certificados raiz do servidor (pacote ca-certificates ou definição curl.cainfo do PHP) e tente novamente. Entretanto, a ligação manual abaixo funciona.",
+        "pl": "Bezpieczne połączenie (SSL) z fexaai.com nie powiodło się: Twój serwer nie mógł zweryfikować certyfikatu (brakujące lub nieaktualne certyfikaty główne albo źle ustawiony zegar serwera). Poproś dostawcę hostingu o aktualizację certyfikatów głównych serwera (pakiet ca-certificates lub ustawienie PHP curl.cainfo), a następnie spróbuj ponownie. W międzyczasie działa połączenie ręczne poniżej."
+    },
+    "Communication between your server and Fexa AI failed (cURL network error no. %d). Try again in a moment; if it happens again, contact your host or use the manual connection below.": {
+        "fr": "La communication entre votre serveur et Fexa AI a échoué (erreur réseau cURL n° %d). Réessayez dans quelques instants ; si cela se reproduit, contactez votre hébergeur ou utilisez la connexion manuelle ci-dessous.",
+        "de": "Die Kommunikation zwischen Ihrem Server und Fexa AI ist fehlgeschlagen (cURL-Netzwerkfehler Nr. %d). Versuchen Sie es gleich noch einmal; falls es erneut passiert, wenden Sie sich an Ihren Hoster oder nutzen Sie die manuelle Verbindung unten.",
+        "es": "La comunicación entre su servidor y Fexa AI ha fallado (error de red cURL n.º %d). Vuelva a intentarlo en unos instantes; si se repite, contacte con su proveedor de alojamiento o utilice la conexión manual de abajo.",
+        "it": "La comunicazione tra il tuo server e Fexa AI non è riuscita (errore di rete cURL n. %d). Riprova tra qualche istante; se succede di nuovo, contatta il tuo hosting o usa la connessione manuale qui sotto.",
+        "nl": "De communicatie tussen uw server en Fexa AI is mislukt (cURL-netwerkfout nr. %d). Probeer het zo meteen opnieuw; gebeurt het weer, neem dan contact op met uw hostingprovider of gebruik de handmatige koppeling hieronder.",
+        "pt": "A comunicação entre o seu servidor e a Fexa AI falhou (erro de rede cURL n.º %d). Tente novamente dentro de instantes; se voltar a acontecer, contacte o seu alojamento ou utilize a ligação manual abaixo.",
+        "pl": "Komunikacja między Twoim serwerem a Fexa AI nie powiodła się (błąd sieci cURL nr %d). Spróbuj ponownie za chwilę; jeśli sytuacja się powtórzy, skontaktuj się z dostawcą hostingu lub użyj połączenia ręcznego poniżej."
+    },
+    "Too many connection attempts in a short time. Wait about ten minutes, then click “Try again” (or use the manual connection below).": {
+        "fr": "Trop de tentatives de connexion en peu de temps. Patientez une dizaine de minutes, puis cliquez sur « Réessayer » (ou utilisez la connexion manuelle ci-dessous).",
+        "de": "Zu viele Verbindungsversuche in kurzer Zeit. Warten Sie etwa zehn Minuten und klicken Sie dann auf „Erneut versuchen“ (oder nutzen Sie die manuelle Verbindung unten).",
+        "es": "Demasiados intentos de conexión en poco tiempo. Espere unos diez minutos y haga clic en «Reintentar» (o utilice la conexión manual de abajo).",
+        "it": "Troppi tentativi di connessione in poco tempo. Attendi una decina di minuti, poi fai clic su «Riprova» (oppure usa la connessione manuale qui sotto).",
+        "nl": "Te veel koppelpogingen in korte tijd. Wacht ongeveer tien minuten en klik dan op “Opnieuw proberen” (of gebruik de handmatige koppeling hieronder).",
+        "pt": "Demasiadas tentativas de ligação em pouco tempo. Aguarde cerca de dez minutos e clique em «Tentar novamente» (ou utilize a ligação manual abaixo).",
+        "pl": "Zbyt wiele prób połączenia w krótkim czasie. Odczekaj około dziesięciu minut, a następnie kliknij „Spróbuj ponownie” (lub użyj połączenia ręcznego poniżej)."
+    },
+    "Your store address cannot be reached from the Internet (address sent: %s). Fexa AI can only connect an online store: a store installed locally (localhost, private IP address or internal network) cannot be connected. Check your store URL (Shop Parameters › Traffic and SEO), then try again.": {
+        "fr": "L'adresse de votre boutique n'est pas accessible depuis Internet (adresse envoyée : %s). Fexa AI ne peut connecter qu'une boutique en ligne : une boutique installée en local (localhost, adresse IP privée ou réseau interne) ne peut pas être connectée. Vérifiez l'URL de votre boutique (Paramètres de la boutique › Trafic et SEO), puis réessayez.",
+        "de": "Die Adresse Ihres Shops ist aus dem Internet nicht erreichbar (gesendete Adresse: %s). Fexa AI kann nur einen Online-Shop verbinden: Ein lokal installierter Shop (localhost, private IP-Adresse oder internes Netzwerk) kann nicht verbunden werden. Prüfen Sie die URL Ihres Shops (Shop-Parameter › Traffic und SEO) und versuchen Sie es erneut.",
+        "es": "La dirección de su tienda no es accesible desde Internet (dirección enviada: %s). Fexa AI solo puede conectar una tienda en línea: una tienda instalada en local (localhost, dirección IP privada o red interna) no se puede conectar. Compruebe la URL de su tienda (Parámetros de la tienda › Tráfico y SEO) y vuelva a intentarlo.",
+        "it": "L'indirizzo del tuo negozio non è raggiungibile da Internet (indirizzo inviato: %s). Fexa AI può collegare solo un negozio online: un negozio installato in locale (localhost, indirizzo IP privato o rete interna) non può essere collegato. Verifica l'URL del negozio (Parametri negozio › Traffico e SEO), poi riprova.",
+        "nl": "Het adres van uw winkel is niet bereikbaar vanaf internet (verzonden adres: %s). Fexa AI kan alleen een online winkel koppelen: een lokaal geïnstalleerde winkel (localhost, privé-IP-adres of intern netwerk) kan niet worden gekoppeld. Controleer de URL van uw winkel (Winkelinstellingen › Verkeer en SEO) en probeer het opnieuw.",
+        "pt": "O endereço da sua loja não está acessível a partir da Internet (endereço enviado: %s). A Fexa AI só pode ligar uma loja online: uma loja instalada localmente (localhost, endereço IP privado ou rede interna) não pode ser ligada. Verifique o URL da sua loja (Parâmetros da loja › Tráfego e SEO) e tente novamente.",
+        "pl": "Adres Twojego sklepu nie jest dostępny z Internetu (wysłany adres: %s). Fexa AI może połączyć tylko sklep online: sklepu zainstalowanego lokalnie (localhost, prywatny adres IP lub sieć wewnętrzna) nie można połączyć. Sprawdź adres URL sklepu (Preferencje sklepu › Ruch i SEO), a następnie spróbuj ponownie."
+    },
+    "Fexa AI rejected the connection request (invalid data). Download the latest version of the module from https://fexaai.com/connect, or use the manual connection below.": {
+        "fr": "Fexa AI a refusé la demande de connexion (données invalides). Téléchargez la dernière version du module sur https://fexaai.com/connect, ou utilisez la connexion manuelle ci-dessous.",
+        "de": "Fexa AI hat die Verbindungsanfrage abgelehnt (ungültige Daten). Laden Sie die neueste Version des Moduls von https://fexaai.com/connect herunter oder nutzen Sie die manuelle Verbindung unten.",
+        "es": "Fexa AI ha rechazado la solicitud de conexión (datos no válidos). Descargue la última versión del módulo en https://fexaai.com/connect o utilice la conexión manual de abajo.",
+        "it": "Fexa AI ha rifiutato la richiesta di connessione (dati non validi). Scarica l'ultima versione del modulo da https://fexaai.com/connect, oppure usa la connessione manuale qui sotto.",
+        "nl": "Fexa AI heeft het koppelverzoek geweigerd (ongeldige gegevens). Download de nieuwste versie van de module via https://fexaai.com/connect, of gebruik de handmatige koppeling hieronder.",
+        "pt": "A Fexa AI recusou o pedido de ligação (dados inválidos). Descarregue a versão mais recente do módulo em https://fexaai.com/connect, ou utilize a ligação manual abaixo.",
+        "pl": "Fexa AI odrzuciła żądanie połączenia (nieprawidłowe dane). Pobierz najnowszą wersję modułu ze strony https://fexaai.com/connect lub użyj połączenia ręcznego poniżej."
+    },
+    "Automatic connection is temporarily disabled on Fexa AI. Use the manual connection below (64-character API key), or try again later.": {
+        "fr": "La connexion automatique est momentanément désactivée chez Fexa AI. Utilisez la connexion manuelle ci-dessous (clé API à 64 caractères), ou réessayez plus tard.",
+        "de": "Die automatische Verbindung ist bei Fexa AI vorübergehend deaktiviert. Nutzen Sie die manuelle Verbindung unten (API-Schlüssel mit 64 Zeichen) oder versuchen Sie es später erneut.",
+        "es": "La conexión automática está desactivada temporalmente en Fexa AI. Utilice la conexión manual de abajo (clave API de 64 caracteres) o vuelva a intentarlo más tarde.",
+        "it": "La connessione automatica è temporaneamente disattivata su Fexa AI. Usa la connessione manuale qui sotto (chiave API di 64 caratteri), oppure riprova più tardi.",
+        "nl": "De automatische koppeling is tijdelijk uitgeschakeld bij Fexa AI. Gebruik de handmatige koppeling hieronder (API-sleutel van 64 tekens), of probeer het later opnieuw.",
+        "pt": "A ligação automática está temporariamente desativada na Fexa AI. Utilize a ligação manual abaixo (chave API de 64 caracteres), ou tente novamente mais tarde.",
+        "pl": "Automatyczne połączenie jest tymczasowo wyłączone w Fexa AI. Użyj połączenia ręcznego poniżej (klucz API z 64 znaków) lub spróbuj ponownie później."
+    },
+    "Fexa AI is having a temporary problem (server error %d). Try again in a few minutes; if it persists, use the manual connection below.": {
+        "fr": "Fexa AI rencontre un problème temporaire (erreur serveur %d). Réessayez dans quelques minutes ; si cela persiste, utilisez la connexion manuelle ci-dessous.",
+        "de": "Bei Fexa AI liegt ein vorübergehendes Problem vor (Serverfehler %d). Versuchen Sie es in einigen Minuten erneut; falls es weiterhin auftritt, nutzen Sie die manuelle Verbindung unten.",
+        "es": "Fexa AI tiene un problema temporal (error del servidor %d). Vuelva a intentarlo en unos minutos; si persiste, utilice la conexión manual de abajo.",
+        "it": "Fexa AI ha un problema temporaneo (errore del server %d). Riprova tra qualche minuto; se persiste, usa la connessione manuale qui sotto.",
+        "nl": "Fexa AI heeft een tijdelijk probleem (serverfout %d). Probeer het over enkele minuten opnieuw; blijft het probleem bestaan, gebruik dan de handmatige koppeling hieronder.",
+        "pt": "A Fexa AI tem um problema temporário (erro do servidor %d). Tente novamente dentro de alguns minutos; se persistir, utilize a ligação manual abaixo.",
+        "pl": "Fexa AI ma chwilowy problem (błąd serwera %d). Spróbuj ponownie za kilka minut; jeśli problem nie ustąpi, użyj połączenia ręcznego poniżej."
+    },
+    "Unexpected response from Fexa AI (HTTP code %d). Try again in a moment; if it persists, use the manual connection below.": {
+        "fr": "Réponse inattendue de Fexa AI (code HTTP %d). Réessayez dans quelques instants ; si cela persiste, utilisez la connexion manuelle ci-dessous.",
+        "de": "Unerwartete Antwort von Fexa AI (HTTP-Code %d). Versuchen Sie es gleich noch einmal; falls es weiterhin auftritt, nutzen Sie die manuelle Verbindung unten.",
+        "es": "Respuesta inesperada de Fexa AI (código HTTP %d). Vuelva a intentarlo en unos instantes; si persiste, utilice la conexión manual de abajo.",
+        "it": "Risposta inattesa da Fexa AI (codice HTTP %d). Riprova tra qualche istante; se persiste, usa la connessione manuale qui sotto.",
+        "nl": "Onverwacht antwoord van Fexa AI (HTTP-code %d). Probeer het zo meteen opnieuw; blijft het probleem bestaan, gebruik dan de handmatige koppeling hieronder.",
+        "pt": "Resposta inesperada da Fexa AI (código HTTP %d). Tente novamente dentro de instantes; se persistir, utilize a ligação manual abaixo.",
+        "pl": "Nieoczekiwana odpowiedź Fexa AI (kod HTTP %d). Spróbuj ponownie za chwilę; jeśli problem nie ustąpi, użyj połączenia ręcznego poniżej."
+    },
+    "Unexpected response from Fexa AI. Try again in a moment; if it persists, use the manual connection below.": {
+        "fr": "Réponse inattendue de Fexa AI. Réessayez dans quelques instants ; si cela persiste, utilisez la connexion manuelle ci-dessous.",
+        "de": "Unerwartete Antwort von Fexa AI. Versuchen Sie es gleich noch einmal; falls es weiterhin auftritt, nutzen Sie die manuelle Verbindung unten.",
+        "es": "Respuesta inesperada de Fexa AI. Vuelva a intentarlo en unos instantes; si persiste, utilice la conexión manual de abajo.",
+        "it": "Risposta inattesa da Fexa AI. Riprova tra qualche istante; se persiste, usa la connessione manuale qui sotto.",
+        "nl": "Onverwacht antwoord van Fexa AI. Probeer het zo meteen opnieuw; blijft het probleem bestaan, gebruik dan de handmatige koppeling hieronder.",
+        "pt": "Resposta inesperada da Fexa AI. Tente novamente dentro de instantes; se persistir, utilize a ligação manual abaixo.",
+        "pl": "Nieoczekiwana odpowiedź Fexa AI. Spróbuj ponownie za chwilę; jeśli problem nie ustąpi, użyj połączenia ręcznego poniżej."
+    },
+    "Store connected to Fexa AI — last exchange %d min ago": {
+        "fr": "Boutique connectée à Fexa AI — dernier échange il y a %d min",
+        "de": "Shop mit Fexa AI verbunden — letzter Austausch vor %d Min.",
+        "es": "Tienda conectada a Fexa AI — último intercambio hace %d min",
+        "it": "Negozio collegato a Fexa AI — ultimo scambio %d min fa",
+        "nl": "Winkel gekoppeld aan Fexa AI — laatste uitwisseling %d min geleden",
+        "pt": "Loja ligada à Fexa AI — última troca há %d min",
+        "pl": "Sklep połączony z Fexa AI — ostatnia wymiana %d min temu"
+    },
+    "Store connected to Fexa AI — last exchange %d h ago": {
+        "fr": "Boutique connectée à Fexa AI — dernier échange il y a %d h",
+        "de": "Shop mit Fexa AI verbunden — letzter Austausch vor %d Std.",
+        "es": "Tienda conectada a Fexa AI — último intercambio hace %d h",
+        "it": "Negozio collegato a Fexa AI — ultimo scambio %d h fa",
+        "nl": "Winkel gekoppeld aan Fexa AI — laatste uitwisseling %d u geleden",
+        "pt": "Loja ligada à Fexa AI — última troca há %d h",
+        "pl": "Sklep połączony z Fexa AI — ostatnia wymiana %d godz. temu"
+    },
+    "Store connected to Fexa AI — last exchange %d d ago": {
+        "fr": "Boutique connectée à Fexa AI — dernier échange il y a %d j",
+        "de": "Shop mit Fexa AI verbunden — letzter Austausch vor %d Tag(en)",
+        "es": "Tienda conectada a Fexa AI — último intercambio hace %d d",
+        "it": "Negozio collegato a Fexa AI — ultimo scambio %d g fa",
+        "nl": "Winkel gekoppeld aan Fexa AI — laatste uitwisseling %d d geleden",
+        "pt": "Loja ligada à Fexa AI — última troca há %d d",
+        "pl": "Sklep połączony z Fexa AI — ostatnia wymiana %d dn. temu"
+    }
+}
